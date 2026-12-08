@@ -15,7 +15,7 @@
   const SUB = {
     units: yen(P.PRICES.unit) + '円/台　<em>2台目からは1台あたり' + yen(P.PRICES.secondOff) + '円引き</em>',
     auto: '＋' + yen(P.PRICES.auto) + '円/台（お掃除機能付きは1台' + yen(P.PRICES.unit + P.PRICES.auto) + '円）',
-    kanzen: '＋' + yen(P.PRICES.kanzen) + '円/台　本体を外して部品まで分解して洗います（※汚れの状態等によります）',
+    kanzen: '＋' + yen(P.PRICES.kanzen) + '円/台　送風ファンとドレンパンを外して洗います（※汚れの状態等によります。機種によって分解できる程度が異なります）',
     highEnd: '＋' + yen(P.PRICES.highEnd) + '円/台　エオリア CS-X・白くまくん X・ノクリア AS-X・霧ヶ峰 FZ・エアレスト。霧ヶ峰 FZ とエアレストは完全分解洗浄のみお受けしています',
     coat: yen(P.PRICES.coat) + '円/台',
     outdoor: yen(P.PRICES.outdoor) + '円/台',
